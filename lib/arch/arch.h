@@ -34,11 +34,14 @@
 
 #define UART1_BASE              0x11020000
 
+#define MY_PERIPH_BASE          0x11022000
+
 // ======== DEFINITIONS =======
 #include "arch_gpio.h"
 #include "arch_rstclk.h"
 #include "arch_timer.h"
 #include "arch_uart.h"
+#include "arch_my_periph.h"
 
 // ======== PERIPHERALS =======
 // GPIO
@@ -54,5 +57,7 @@
 
 // UART
 #define UART1                   (*(UART_t*)UART1_BASE)
+
+#define MY_PERIPH               (*(MY_PERIPH_t*)MY_PERIPH_BASE)
 
 #endif
